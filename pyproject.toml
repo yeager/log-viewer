@@ -9,3 +9,7 @@ dependencies = ["PyGObject>=3.42"]
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/io.github.yeager.LogViewer.svg", "data/icons/log-viewer.svg", "data/icons/se.danielnylander.log-viewer.svg"]
+"share/applications" = ["data/io.github.yeager.LogViewer.desktop", "data/se.danielnylander.log-viewer.desktop"]
